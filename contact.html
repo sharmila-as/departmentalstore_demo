@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us — Smart Mart Departmental Store</title>
+  <meta name="description" content="Contact Smart Mart — visit our store, call us, or send an enquiry via WhatsApp." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <a href="https://wa.me/919999999999?text=Hello%2C%20I%20visited%20Smart%20Mart%20website%20and%20would%20like%20to%20enquire."
+     class="wa-float" target="_blank" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-brand">
+      <div class="nav-brand-icon">🛒</div>
+      <div><div class="nav-brand-text">Smart Mart</div><div class="nav-brand-sub">Departmental Store</div></div>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="offers.html">Offers</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+      <li><a href="#" onclick="quickEnquiry()" class="nav-cta"><i class="fab fa-whatsapp"></i> WhatsApp</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+  </nav>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="index.html"><i class="fas fa-home" style="margin-right:8px"></i>Home</a>
+    <a href="products.html"><i class="fas fa-box" style="margin-right:8px"></i>Products</a>
+    <a href="offers.html"><i class="fas fa-tag" style="margin-right:8px"></i>Offers</a>
+    <a href="about.html"><i class="fas fa-store" style="margin-right:8px"></i>About</a>
+    <a href="contact.html"><i class="fas fa-phone" style="margin-right:8px"></i>Contact</a>
+    <a href="#" onclick="quickEnquiry()" class="m-cta"><i class="fab fa-whatsapp" style="margin-right:8px"></i>WhatsApp Us</a>
+  </div>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="page-hero-content">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <i class="fas fa-chevron-right" style="font-size:9px;opacity:0.5"></i>
+        <span style="color:rgba(255,255,255,0.7)">Contact</span>
+      </div>
+      <h1>Get in <span>Touch</span></h1>
+      <p>Visit us, call us, or send a WhatsApp message — we're here to help</p>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="section">
+    <div class="contact-grid container">
+
+      <!-- Contact Info Side -->
+      <div class="contact-info reveal">
+        <div class="s-eyebrow" style="margin-bottom:16px">📞 Find Us</div>
+        <h3>Contact Information</h3>
+        <p>We're available in-store and on WhatsApp. Message us anytime for product enquiries or to check availability.</p>
+
+        <div class="contact-item">
+          <div class="c-icon"><i class="fas fa-phone"></i></div>
+          <div>
+            <h4>Phone Number</h4>
+            <p><a href="tel:+919999999999">+91 99999 99999</a></p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="c-icon green"><i class="fab fa-whatsapp"></i></div>
+          <div>
+            <h4>WhatsApp</h4>
+            <p>
+              <a href="https://wa.me/919999999999?text=Hello%2C%20I%20visited%20Smart%20Mart%20website." target="_blank">+91 99999 99999</a>
+            </p>
+            <button onclick="quickEnquiry()" class="btn btn-wa btn-sm" style="margin-top:10px">
+              <i class="fab fa-whatsapp"></i> Open WhatsApp
+            </button>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="c-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div>
+            <h4>Store Address</h4>
+            <p>123, Main Road, Near Bus Stand<br />Your City, Your State — 000 000</p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="c-icon"><i class="fas fa-clock"></i></div>
+          <div>
+            <h4>Store Hours</h4>
+            <p>Mon – Sat: 8:00 AM – 9:00 PM<br />Sunday: 9:00 AM – 7:00 PM</p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="c-icon"><i class="fas fa-envelope"></i></div>
+          <div>
+            <h4>Email</h4>
+            <p><a href="mailto:info@smartmart.com">info@smartmart.com</a></p>
+          </div>
+        </div>
+
+        <!-- Map placeholder -->
+        <div class="map-box">
+          <i class="fas fa-map-marked-alt"></i>
+          <div>
+            <div style="font-weight:700;color:var(--text-dark);font-size:0.9rem">Smart Mart Departmental Store</div>
+            <div>123, Main Road, Your City</div>
+            <a href="https://maps.google.com" target="_blank"
+               style="color:var(--green-dark);font-weight:600;font-size:0.82rem;margin-top:6px;display:inline-block">
+              <i class="fas fa-external-link-alt" style="margin-right:4px;font-size:10px"></i>
+              Open in Google Maps
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="contact-form-card reveal">
+        <h3>📬 Send an Enquiry</h3>
+        <p>Fill in the form below and we'll open WhatsApp with a pre-filled message for you.</p>
+
+        <form id="contactForm" novalidate>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="cName">Your Name <span style="color:var(--green-dark)">*</span></label>
+              <input type="text" id="cName" name="name" placeholder="e.g. Ramesh Kumar" required />
+            </div>
+            <div class="form-group">
+              <label for="cPhone">Phone Number <span style="color:var(--green-dark)">*</span></label>
+              <input type="tel" id="cPhone" name="phone" placeholder="10-digit mobile" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="cProduct">Product / Category Interested</label>
+            <select id="cProduct" name="product">
+              <option value="General Enquiry">🛒 General Enquiry</option>
+              <option value="Groceries">🌾 Groceries</option>
+              <option value="Snacks & Biscuits">🍪 Snacks & Biscuits</option>
+              <option value="Beverages">🥤 Beverages</option>
+              <option value="Dairy Products">🥛 Dairy Products</option>
+              <option value="Personal Care">🧴 Personal Care</option>
+              <option value="Household Items">🧹 Household Items</option>
+              <option value="Stationery">📓 Stationery</option>
+              <option value="Current Offers & Deals">🎉 Current Offers & Deals</option>
+              <option value="Bulk / Wholesale Order">📦 Bulk / Wholesale Order</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="cMessage">Message <span style="color:var(--text-light);font-weight:400">(optional)</span></label>
+            <textarea id="cMessage" name="message" placeholder="Tell us what you need or any specific questions..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-wa form-submit">
+            <i class="fab fa-whatsapp"></i> Send via WhatsApp
+          </button>
+          <p class="form-note">
+            🔒 Your details are only shared directly with us via WhatsApp. No data is stored.
+          </p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="s-header reveal">
+        <div class="s-eyebrow">❓ Common Questions</div>
+        <h2 class="s-title">Frequently Asked <span>Questions</span></h2>
+        <div class="s-rule"></div>
+      </div>
+      <div style="max-width:800px;margin:0 auto;display:flex;flex-direction:column;gap:14px">
+        <div class="reveal" style="background:var(--white);border:1.5px solid var(--gray-200);border-radius:var(--r-md);padding:22px 26px;transition:var(--t)"
+             onmouseenter="this.style.borderColor='var(--green)'" onmouseleave="this.style.borderColor='var(--gray-200)'">
+          <div style="font-weight:700;color:var(--text-dark);margin-bottom:8px;font-size:0.95rem">
+            <span style="color:var(--green-dark);margin-right:8px">Q.</span>Do you take WhatsApp orders?
+          </div>
+          <p style="font-size:0.88rem;color:var(--text-light);line-height:1.7">
+            Yes! You can message us your list on WhatsApp and we'll confirm availability and pricing instantly.
+          </p>
+        </div>
+        <div class="reveal" style="background:var(--white);border:1.5px solid var(--gray-200);border-radius:var(--r-md);padding:22px 26px;transition:var(--t)"
+             onmouseenter="this.style.borderColor='var(--green)'" onmouseleave="this.style.borderColor='var(--gray-200)'">
+          <div style="font-weight:700;color:var(--text-dark);margin-bottom:8px;font-size:0.95rem">
+            <span style="color:var(--green-dark);margin-right:8px">Q.</span>Do you offer bulk / wholesale pricing?
+          </div>
+          <p style="font-size:0.88rem;color:var(--text-light);line-height:1.7">
+            Yes, we offer special pricing for bulk purchases. Contact us via WhatsApp or visit the store with your requirements.
+          </p>
+        </div>
+        <div class="reveal" style="background:var(--white);border:1.5px solid var(--gray-200);border-radius:var(--r-md);padding:22px 26px;transition:var(--t)"
+             onmouseenter="this.style.borderColor='var(--green)'" onmouseleave="this.style.borderColor='var(--gray-200)'">
+          <div style="font-weight:700;color:var(--text-dark);margin-bottom:8px;font-size:0.95rem">
+            <span style="color:var(--green-dark);margin-right:8px">Q.</span>What payment methods do you accept?
+          </div>
+          <p style="font-size:0.88rem;color:var(--text-light);line-height:1.7">
+            We accept cash, UPI payments (Google Pay, PhonePe, Paytm), and debit/credit cards.
+          </p>
+        </div>
+        <div class="reveal" style="background:var(--white);border:1.5px solid var(--gray-200);border-radius:var(--r-md);padding:22px 26px;transition:var(--t)"
+             onmouseenter="this.style.borderColor='var(--green)'" onmouseleave="this.style.borderColor='var(--gray-200)'">
+          <div style="font-weight:700;color:var(--text-dark);margin-bottom:8px;font-size:0.95rem">
+            <span style="color:var(--green-dark);margin-right:8px">Q.</span>What are your store timings?
+          </div>
+          <p style="font-size:0.88rem;color:var(--text-light);line-height:1.7">
+            Monday to Saturday: 8:00 AM – 9:00 PM. Sundays: 9:00 AM – 7:00 PM. We are open on all public holidays.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="nav-brand"><div class="nav-brand-icon">🛒</div><div><div class="nav-brand-text">Smart Mart</div><div class="nav-brand-sub">Departmental Store</div></div></div>
+        <p>Everything You Need In One Place.</p>
+        <div class="footer-social">
+          <a href="#" class="f-social"><i class="fab fa-facebook"></i></a>
+          <a href="#" class="f-social"><i class="fab fa-instagram"></i></a>
+          <a href="https://wa.me/919999999999" target="_blank" class="f-social"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-col"><h4>Pages</h4><ul><li><a href="index.html">Home</a></li><li><a href="products.html">Products</a></li><li><a href="offers.html">Offers</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer-col"><h4>Store Hours</h4><ul><li style="color:rgba(255,255,255,0.5);font-size:0.83rem">Mon–Sat: 8 AM – 9 PM</li><li style="color:rgba(255,255,255,0.5);font-size:0.83rem">Sunday: 9 AM – 7 PM</li><li style="color:rgba(255,255,255,0.5);font-size:0.83rem">Open on Holidays</li></ul></div>
+      <div class="footer-col"><h4>Contact</h4><ul><li><a href="tel:9999999999"><i class="fas fa-phone" style="margin-right:6px;color:var(--green)"></i>+91 99999 99999</a></li><li><a href="https://wa.me/919999999999" target="_blank"><i class="fab fa-whatsapp" style="margin-right:6px;color:var(--green)"></i>WhatsApp</a></li><li style="color:rgba(255,255,255,0.4);font-size:0.78rem;margin-top:4px"><i class="fas fa-map-marker-alt" style="margin-right:6px;color:var(--green)"></i>123 Main Road, Your City</li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2025 <span>Smart Mart Departmental Store</span>. All rights reserved.</p></div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Offers & Deals — Smart Mart Departmental Store</title>
+  <meta name="description" content="Latest offers at Smart Mart — weekly deals, BOGO offers, festival discounts and family combo packs." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    /* Countdown timer */
+    .countdown {
+      display: flex; gap: 12px; flex-wrap: wrap;
+      margin-top: 18px;
+    }
+    .cd-box {
+      background: rgba(255,255,255,0.15);
+      border: 1px solid rgba(255,255,255,0.25);
+      border-radius: var(--r-sm);
+      padding: 10px 14px;
+      text-align: center; min-width: 60px;
+    }
+    .cd-num {
+      font-family: 'Syne', sans-serif;
+      font-size: 1.6rem; font-weight: 800;
+      color: #fff; line-height: 1;
+    }
+    .cd-lbl { font-size: 0.65rem; color: rgba(255,255,255,0.6); text-transform: uppercase; letter-spacing: 0.5px; }
+
+    /* Offer list inside card */
+    .offer-items { margin-top: 16px; position: relative; }
+    .offer-item {
+      display: flex; align-items: center; gap: 10px;
+      padding: 8px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.12);
+      font-size: 0.85rem; color: rgba(255,255,255,0.85);
+    }
+    .offer-item:last-child { border-bottom: none; }
+    .offer-item i { color: var(--green-light); font-size: 12px; flex-shrink: 0; }
+
+    /* Offer CTA button */
+    .offer-cta {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(255,255,255,0.15);
+      border: 1.5px solid rgba(255,255,255,0.35);
+      color: #fff; font-size: 0.82rem; font-weight: 700;
+      padding: 9px 20px; border-radius: var(--r-full);
+      cursor: pointer; transition: var(--t);
+      margin-top: 18px; font-family: 'DM Sans', sans-serif;
+      text-decoration: none;
+    }
+    .offer-cta:hover { background: rgba(255,255,255,0.28); transform: translateY(-2px); }
+
+    .offer-validity {
+      font-size: 0.72rem; color: rgba(255,255,255,0.5);
+      margin-top: 14px; position: relative;
+    }
+  </style>
+</head>
+<body>
+
+  <a href="https://wa.me/919999999999?text=Hello%2C%20I%20visited%20Smart%20Mart%20website%20and%20would%20like%20to%20enquire%20about%20your%20offers."
+     class="wa-float" target="_blank" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-brand">
+      <div class="nav-brand-icon">🛒</div>
+      <div><div class="nav-brand-text">Smart Mart</div><div class="nav-brand-sub">Departmental Store</div></div>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="offers.html" class="active">Offers</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="#" onclick="quickEnquiry()" class="nav-cta"><i class="fab fa-whatsapp"></i> WhatsApp</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+  </nav>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="index.html"><i class="fas fa-home" style="margin-right:8px"></i>Home</a>
+    <a href="products.html"><i class="fas fa-box" style="margin-right:8px"></i>Products</a>
+    <a href="offers.html"><i class="fas fa-tag" style="margin-right:8px"></i>Offers</a>
+    <a href="about.html"><i class="fas fa-store" style="margin-right:8px"></i>About</a>
+    <a href="contact.html"><i class="fas fa-phone" style="margin-right:8px"></i>Contact</a>
+    <a href="#" onclick="quickEnquiry()" class="m-cta"><i class="fab fa-whatsapp" style="margin-right:8px"></i>WhatsApp Us</a>
+  </div>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="page-hero-content">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <i class="fas fa-chevron-right" style="font-size:9px;opacity:0.5"></i>
+        <span style="color:rgba(255,255,255,0.7)">Offers</span>
+      </div>
+      <h1>Latest <span>Offers & Deals</span></h1>
+      <p>Handpicked deals updated weekly — save more every time you shop</p>
+    </div>
+  </section>
+
+  <!-- OFFER TICKER -->
+  <div class="offer-ticker">
+    <div class="ticker-wrap">
+      <div class="ticker-label">🔥 Live Deals</div>
+      <div class="ticker-track">
+        <div class="ticker-inner">
+          <span>🛒 Weekly Offer: Grocery Essentials at 20% Off</span>
+          <span>🥛 BOGO — Buy 1 Litre Milk, Get 500ml Free</span>
+          <span>🧹 Household Bundle — 3 Products for the price of 2</span>
+          <span>🍪 Weekend Special — Biscuits & Snacks Combo Pack</span>
+          <span>🎉 Festival Discount — Up to 25% on Personal Care</span>
+          <span>🛒 Weekly Offer: Grocery Essentials at 20% Off</span>
+          <span>🥛 BOGO — Buy 1 Litre Milk, Get 500ml Free</span>
+          <span>🧹 Household Bundle — 3 Products for the price of 2</span>
+          <span>🍪 Weekend Special — Biscuits & Snacks Combo Pack</span>
+          <span>🎉 Festival Discount — Up to 25% on Personal Care</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FEATURED OFFER -->
+  <section class="section">
+    <div class="container">
+      <div class="s-header reveal">
+        <div class="s-eyebrow"><i class="fas fa-fire" style="font-size:10px"></i> This Week's Best</div>
+        <h2 class="s-title">Current <span>Promotions</span></h2>
+        <p class="s-sub">All offers valid at Smart Mart store. WhatsApp us to confirm availability.</p>
+        <div class="s-rule"></div>
+      </div>
+
+      <!-- Featured Big Offer -->
+      <div class="offer-featured reveal" style="margin-bottom:30px">
+        <div class="offer-featured-content">
+          <div class="offer-featured-label"><i class="fas fa-crown" style="font-size:11px"></i> Featured Deal of the Week</div>
+          <h2>Weekly Grocery <em>Mega Offer</em></h2>
+          <p>Stock up on your monthly groceries and save big. Rice, oil, dal, atta and all kitchen staples — up to 20% off this week only.</p>
+          <div style="display:flex;gap:12px;flex-wrap:wrap">
+            <button class="btn btn-primary" onclick="offerEnquiry('Weekly Grocery Mega Offer — Up to 20% off')">
+              <i class="fab fa-whatsapp"></i> Claim This Deal
+            </button>
+            <a href="products.html" class="btn btn-outline" style="color:#fff;border-color:rgba(255,255,255,0.3)">View Products</a>
+          </div>
+          <div class="offer-validity">⏰ Valid this week · Offer subject to stock availability</div>
+        </div>
+        <div class="offer-featured-visual">🛒</div>
+      </div>
+
+      <!-- Offers Grid -->
+      <div class="offers-grid">
+
+        <!-- BOGO -->
+        <div class="offer-card offer-card-2 reveal">
+          <div class="offer-top">
+            <div class="offer-icon">🥛</div>
+            <div style="text-align:right">
+              <div class="offer-badge-pct">1+1<sub>FREE</sub></div>
+            </div>
+          </div>
+          <div class="offer-title">Buy 1 Get 1 Free</div>
+          <div class="offer-desc">On selected dairy products, beverages and personal care items. Double your value with every purchase.</div>
+          <div class="offer-items">
+            <div class="offer-item"><i class="fas fa-check-circle"></i> Full Cream Milk (500ml)</div>
+            <div class="offer-item"><i class="fas fa-check-circle"></i> Selected Juice Packs</div>
+            <div class="offer-item"><i class="fas fa-check-circle"></i> Shampoo Sachets (select brands)</div>
+            <div class="offer-item"><i class="fas fa-check-circle"></i> Soap Bars</div>
+          </div>
+          <button class="offer-cta" onclick="offerEnquiry('Buy 1 Get 1 Free — Dairy & Personal Care')">
+            <i class="fab fa-whatsapp"></i> Enquire on WhatsApp
+          </button>
+          <div class="offer-validity">⏰ Limited period offer</div>
+        </div>
+
+        <!-- Festival Discounts -->
+        <div class="offer-card offer-card-3 reveal">
+          <div class="offer-top">
+            <div class="offer-icon">🎉</div>
+            <div style="text-align:right">
+              <div class="offer-badge-pct">25<sub>% Off</sub></div>
+            </div>
+          </div>
+          <div class="offer-title">Festival Discounts</div>
+          <div class="offer-desc">Celebrate every festival with bumper discounts on selected products across all categories.</div>
+          <div class="offer-items">
+            <div class="offer-item"><i class="fas fa-check-circle"></i> Premium Chocolates & Sweets</div>
+            <div class="offer-item"><i class="fas fa-check-circle"></i> Gift Packs & Combos</div>
+            <div class="offer-item"><i class="fas fa-check-circle"></i> Personal Care Sets</div>
+            <div class="offer-item"><i class="fas fa-check-circle"></i> Premium Beverages</div>
+          </div>
+          <button class="offer-cta" onclick="offerEnquiry('Festival Discounts — Up to 25% Off')">
+            <i class="fab fa-whatsapp"></i> Enquire on WhatsApp
+          </button>
+          <div class="offer-validity">⏰ During festival seasons</div>
+        </div>
+
+        <!-- Family Combo -->
+        <div class="offer-card offer-card-4 reveal">
+          <div class="offer-top">
+            <div class="offer-icon">👨‍👩‍👧‍👦</div>
+            <div style="text-align:right">
+              <div class="offer-badge-pct">COMBO<sub> DEAL</sub></div>
+            </div>
+          </div>
+          <div class="offer-title">Family Combo Packs</div>
+          <div class="offer-desc">Pre-assembled family-size value packs covering all your monthly household essentials in one bundle.</div>
+          <div class="offer-items">
+            <div class="offer-item"><i class="fas fa-check-circle"></i> Monthly Grocery Bundle</div>
+            <div class="offer-item"><i class="fas fa-check-circle"></i> Personal Care Family Pack</div>
+            <div class="offer-item"><i class="fas fa-check-circle"></i> Household Essentials Kit</div>
+            <div class="offer-item"><i class="fas fa-check-circle"></i> Snacks & Beverages Pack</div>
+          </div>
+          <button class="offer-cta" onclick="offerEnquiry('Family Combo Pack Enquiry')">
+            <i class="fab fa-whatsapp"></i> Enquire on WhatsApp
+          </button>
+          <div class="offer-validity">⏰ Available year-round</div>
+        </div>
+
+        <!-- Weekend Deals -->
+        <div class="offer-card offer-card-5 reveal">
+          <div class="offer-top">
+            <div class="offer-icon">📅</div>
+            <div style="text-align:right">
+              <div class="offer-badge-pct">SAT–SUN<sub> ONLY</sub></div>
+            </div>
+          </div>
+          <div class="offer-title">Special Weekend Deals</div>
+          <div class="offer-desc">Exclusive Saturday & Sunday deals — fresh stock, extra discounts and special combo bundles only on weekends.</div>
+          <div class="offer-items">
+            <div class="offer-item"><i class="fas fa-check-circle"></i> Fresh Produce & Dairy Deals</div>
+            <div class="offer-item"><i class="fas fa-check-circle"></i> Bakery & Bread Specials</div>
+            <div class="offer-item"><i class="fas fa-check-circle"></i> Weekend Grocery Bundle</div>
+            <div class="offer-item"><i class="fas fa-check-circle"></i> Beverages at Special Price</div>
+          </div>
+          <button class="offer-cta" onclick="offerEnquiry('Weekend Special Deal Enquiry')">
+            <i class="fab fa-whatsapp"></i> Enquire on WhatsApp
+          </button>
+          <div class="offer-validity">⏰ Every Saturday & Sunday</div>
+        </div>
+
+        <!-- Loyalty Card offer -->
+        <div class="offer-card offer-card-1 reveal" style="grid-column:1/-1">
+          <div style="display:grid;grid-template-columns:1fr auto;gap:30px;align-items:center">
+            <div>
+              <div class="offer-top" style="margin-bottom:14px">
+                <div class="offer-icon">⭐</div>
+              </div>
+              <div class="offer-title" style="font-size:1.5rem">Loyal Customer Benefits</div>
+              <div class="offer-desc">Regular customers enjoy exclusive benefits. Shop frequently and save even more every visit to Smart Mart.</div>
+              <div style="display:flex;gap:10px;flex-wrap:wrap;position:relative">
+                <span class="offer-tag">Priority Service</span>
+                <span class="offer-tag">Special Pricing</span>
+                <span class="offer-tag">Early Access to Deals</span>
+                <span class="offer-tag">Bulk Order Discounts</span>
+              </div>
+              <button class="offer-cta" onclick="offerEnquiry('Loyal Customer Benefits Enquiry')">
+                <i class="fab fa-whatsapp"></i> WhatsApp to Register
+              </button>
+            </div>
+            <div style="font-size:80px;opacity:0.3;flex-shrink:0">🌟</div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom CTA -->
+      <div class="reveal" style="text-align:center;margin-top:52px;padding:50px;background:var(--off-white);border-radius:var(--r-xl);border:1.5px solid var(--gray-200)">
+        <div style="font-size:2.5rem;margin-bottom:14px">🎯</div>
+        <h3 style="font-family:'Syne',sans-serif;font-size:1.5rem;font-weight:800;color:var(--text-dark);margin-bottom:10px">Want a Custom Deal?</h3>
+        <p style="color:var(--text-light);margin-bottom:26px;max-width:480px;margin-left:auto;margin-right:auto">
+          Buying in bulk or need a special price on a product? Chat with us on WhatsApp and we'll work something out.
+        </p>
+        <button class="btn btn-wa btn-lg" onclick="quickEnquiry()">
+          <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="nav-brand"><div class="nav-brand-icon">🛒</div><div><div class="nav-brand-text">Smart Mart</div><div class="nav-brand-sub">Departmental Store</div></div></div>
+        <p>Everything You Need In One Place.</p>
+        <div class="footer-social">
+          <a href="#" class="f-social"><i class="fab fa-facebook"></i></a>
+          <a href="#" class="f-social"><i class="fab fa-instagram"></i></a>
+          <a href="https://wa.me/919999999999" target="_blank" class="f-social"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-col"><h4>Pages</h4><ul><li><a href="index.html">Home</a></li><li><a href="products.html">Products</a></li><li><a href="offers.html">Offers</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer-col"><h4>Current Offers</h4><ul><li><a href="#">Weekly Groceries</a></li><li><a href="#">Buy 1 Get 1</a></li><li><a href="#">Festival Deals</a></li><li><a href="#">Family Combos</a></li><li><a href="#">Weekend Deals</a></li></ul></div>
+      <div class="footer-col"><h4>Contact</h4><ul><li><a href="tel:9999999999"><i class="fas fa-phone" style="margin-right:6px;color:var(--green)"></i>+91 99999 99999</a></li><li><a href="https://wa.me/919999999999" target="_blank"><i class="fab fa-whatsapp" style="margin-right:6px;color:var(--green)"></i>WhatsApp</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2025 <span>Smart Mart Departmental Store</span>. All rights reserved.</p></div>
+  </footer>
+
+  <script src="js/script.js"></script>
+  <script>
+    function offerEnquiry(offerName) {
+      const text =
+        `Hello,\nI visited Smart Mart website.\n\n` +
+        `I am interested in the offer:\n*${offerName}*\n\n` +
+        `Please share more details about this offer. Thank you!`;
+      window.open('https://wa.me/919999999999?text=' + encodeURIComponent(text), '_blank');
+    }
+  </script>
+</body>
+</html>

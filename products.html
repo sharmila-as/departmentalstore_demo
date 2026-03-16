@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Products — Smart Mart Departmental Store</title>
+  <meta name="description" content="Browse all products at Smart Mart — rice, oil, biscuits, beverages, personal care, dairy and more." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <style>
+    /* Product filter tabs */
+    .filter-bar {
+      display: flex; gap: 10px; flex-wrap: wrap;
+      margin-bottom: 40px; justify-content: center;
+    }
+    .filter-btn {
+      padding: 9px 20px;
+      border-radius: var(--r-full);
+      border: 1.5px solid var(--gray-200);
+      background: var(--white);
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.85rem; font-weight: 600;
+      color: var(--text-body);
+      cursor: pointer; transition: var(--t);
+    }
+    .filter-btn:hover { border-color: var(--green); color: var(--green-dark); }
+    .filter-btn.active {
+      background: var(--navy); color: var(--white);
+      border-color: var(--navy);
+      box-shadow: var(--shadow-md);
+    }
+    .product-section { margin-bottom: 60px; }
+    .product-section-header {
+      display: flex; align-items: center; gap: 14px;
+      padding: 14px 20px;
+      background: var(--navy);
+      border-radius: var(--r-md);
+      margin-bottom: 24px;
+    }
+    .product-section-header .sec-icon { font-size: 1.6rem; }
+    .product-section-header h3 {
+      font-family: 'Syne', sans-serif;
+      font-size: 1.1rem; font-weight: 700; color: var(--white);
+    }
+    .product-section-header .sec-count {
+      margin-left: auto; font-size: 0.72rem; font-weight: 700;
+      color: var(--green); background: rgba(0,200,83,0.12);
+      padding: 3px 10px; border-radius: var(--r-full);
+      border: 1px solid rgba(0,200,83,0.25);
+    }
+  </style>
+</head>
+<body>
+
+  <a href="https://wa.me/919999999999?text=Hello%2C%20I%20visited%20Smart%20Mart%20website%20and%20would%20like%20to%20enquire."
+     class="wa-float" target="_blank" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-brand">
+      <div class="nav-brand-icon">🛒</div>
+      <div><div class="nav-brand-text">Smart Mart</div><div class="nav-brand-sub">Departmental Store</div></div>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html" class="active">Products</a></li>
+      <li><a href="offers.html">Offers</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="#" onclick="quickEnquiry()" class="nav-cta"><i class="fab fa-whatsapp"></i> WhatsApp</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+  </nav>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="index.html"><i class="fas fa-home" style="margin-right:8px"></i>Home</a>
+    <a href="products.html"><i class="fas fa-box" style="margin-right:8px"></i>Products</a>
+    <a href="offers.html"><i class="fas fa-tag" style="margin-right:8px"></i>Offers</a>
+    <a href="about.html"><i class="fas fa-store" style="margin-right:8px"></i>About</a>
+    <a href="contact.html"><i class="fas fa-phone" style="margin-right:8px"></i>Contact</a>
+    <a href="#" onclick="quickEnquiry()" class="m-cta"><i class="fab fa-whatsapp" style="margin-right:8px"></i>WhatsApp Us</a>
+  </div>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="page-hero-content">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <i class="fas fa-chevron-right" style="font-size:9px;opacity:0.5"></i>
+        <span style="color:rgba(255,255,255,0.7)">Products</span>
+      </div>
+      <h1>Our <span>Products</span></h1>
+      <p>500+ quality products across 7 categories — all in one store</p>
+    </div>
+  </section>
+
+  <!-- PRODUCTS SECTION -->
+  <section class="section">
+    <div class="container">
+
+      <!-- Filter Tabs -->
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">🛒 All Products</button>
+        <button class="filter-btn" data-filter="groceries">🌾 Groceries</button>
+        <button class="filter-btn" data-filter="snacks">🍪 Snacks</button>
+        <button class="filter-btn" data-filter="beverages">🥤 Beverages</button>
+        <button class="filter-btn" data-filter="personal">🧴 Personal Care</button>
+        <button class="filter-btn" data-filter="dairy">🥛 Dairy</button>
+        <button class="filter-btn" data-filter="household">🧹 Household</button>
+      </div>
+
+      <!-- GROCERIES -->
+      <div class="product-section" data-category="groceries">
+        <div class="product-section-header reveal">
+          <span class="sec-icon">🌾</span>
+          <h3>Groceries</h3>
+          <span class="sec-count">3 Products</span>
+        </div>
+        <div class="products-grid">
+          <div class="product-card reveal">
+            <div class="product-img">🌾<span class="product-badge badge-fresh">Fresh</span></div>
+            <div class="product-body">
+              <div class="product-name">Premium Basmati Rice</div>
+              <div class="product-desc">Long-grain aromatic basmati rice. Available in 1kg, 5kg & 25kg packs. Ideal for everyday cooking and biryani.</div>
+            </div>
+            <div class="product-footer">
+              <button class="product-enquire" onclick="enquireProduct('Premium Basmati Rice')">
+                <i class="fab fa-whatsapp"></i> Enquire on WhatsApp
+              </button>
+            </div>
+          </div>
+          <div class="product-card reveal">
+            <div class="product-img">🫙<span class="product-badge badge-popular">Popular</span></div>
+            <div class="product-body">
+              <div class="product-name">Refined Cooking Oil</div>
+              <div class="product-desc">Sunflower & groundnut refined oil. Light on the stomach and ideal for all cooking methods. 1L & 5L packs.</div>
+            </div>
+            <div class="product-footer">
+              <button class="product-enquire" onclick="enquireProduct('Refined Cooking Oil')">
+                <i class="fab fa-whatsapp"></i> Enquire on WhatsApp
+              </button>
+            </div>
+          </div>
+          <div class="product-card reveal">
+            <div class="product-img">🍞<span class="product-badge badge-fresh">Fresh</span></div>
+            <div class="product-body">
+              <div class="product-name">Fresh Bread</div>
+              <div class="product-desc">Soft, freshly baked white and brown bread. Delivered daily. Perfect for sandwiches and breakfast.</div>
+            </div>
+            <div class="product-footer">
+              <button class="product-enquire" onclick="enquireProduct('Fresh Bread')">
+                <i class="fab fa-whatsapp"></i> Enquire on WhatsApp
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SNACKS -->
+      <div class="product-section" data-category="snacks">
+        <div class="product-section-header reveal">
+          <span class="sec-icon">🍪</span>
+          <h3>Snacks</h3>
+          <span class="sec-count">2 Products</span>
+        </div>
+        <div class="products-grid">
+          <div class="product-card reveal">
+            <div class="product-img">🍪<span class="product-badge badge-popular">Popular</span></div>
+            <div class="product-body">
+              <div class="product-name">Assorted Biscuits</div>
+              <div class="product-desc">Wide range — Marie, Bourbon, Cream Crackers, Digestive & more. All major brands stocked.</div>
+            </div>
+            <div class="product-footer">
+              <button class="product-enquire" onclick="enquireProduct('Assorted Biscuits')">
+                <i class="fab fa-whatsapp"></i> Enquire on WhatsApp
+              </button>
+            </div>
+          </div>
+          <div class="product-card reveal">
+            <div class="product-img">🍫<span class="product-badge badge-deal">Best Value</span></div>
+            <div class="product-body">
+              <div class="product-name">Chocolates & Candies</div>
+              <div class="product-desc">Cadbury, Kit Kat, Dairy Milk, 5 Star and assorted candy packs. Individual pieces and family packs.</div>
+            </div>
+            <div class="product-footer">
+              <button class="product-enquire" onclick="enquireProduct('Chocolates & Candies')">
+                <i class="fab fa-whatsapp"></i> Enquire on WhatsApp
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- BEVERAGES -->
+      <div class="product-section" data-category="beverages">
+        <div class="product-section-header reveal">
+          <span class="sec-icon">🥤</span>
+          <h3>Beverages</h3>
+          <span class="sec-count">2 Products</span>
+        </div>
+        <div class="products-grid">
+          <div class="product-card reveal">
+            <div class="product-img">🥤<span class="product-badge badge-popular">Popular</span></div>
+            <div class="product-body">
+              <div class="product-name">Soft Drinks & Cola</div>
+              <div class="product-desc">Pepsi, Coca-Cola, Sprite, Fanta, Limca and more. 250ml, 500ml, 1L & 2L bottles available.</div>
+            </div>
+            <div class="product-footer">
+              <button class="product-enquire" onclick="enquireProduct('Soft Drinks & Cola')">
+                <i class="fab fa-whatsapp"></i> Enquire on WhatsApp
+              </button>
+            </div>
+          </div>
+          <div class="product-card reveal">
+            <div class="product-img">☕<span class="product-badge badge-daily">Daily Use</span></div>
+            <div class="product-body">
+              <div class="product-name">Tea, Coffee & Juices</div>
+              <div class="product-desc">Tata Tea, Bru Coffee, Tropicana & Real Fruit Juices. All pack sizes in stock.</div>
+            </div>
+            <div class="product-footer">
+              <button class="product-enquire" onclick="enquireProduct('Tea, Coffee & Juices')">
+                <i class="fab fa-whatsapp"></i> Enquire on WhatsApp
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PERSONAL CARE -->
+      <div class="product-section" data-category="personal">
+        <div class="product-section-header reveal">
+          <span class="sec-icon">🧴</span>
+          <h3>Personal Care</h3>
+          <span class="sec-count">2 Products</span>
+        </div>
+        <div class="products-grid">
+          <div class="product-card reveal">
+            <div class="product-img">🧴<span class="product-badge badge-popular">Popular</span></div>
+            <div class="product-body">
+              <div class="product-name">Shampoo & Conditioner</div>
+              <div class="product-desc">Head & Shoulders, Pantene, Dove, Sunsilk — all variants. Sachet packs to large bottles.</div>
+            </div>
+            <div class="product-footer">
+              <button class="product-enquire" onclick="enquireProduct('Shampoo & Conditioner')">
+                <i class="fab fa-whatsapp"></i> Enquire on WhatsApp
+              </button>
+            </div>
+          </div>
+          <div class="product-card reveal">
+            <div class="product-img">🪥<span class="product-badge badge-daily">Daily Use</span></div>
+            <div class="product-body">
+              <div class="product-name">Soap & Toothpaste</div>
+              <div class="product-desc">Lux, Dove, Dettol soaps. Colgate, Pepsodent, Sensodyne toothpaste — full range available.</div>
+            </div>
+            <div class="product-footer">
+              <button class="product-enquire" onclick="enquireProduct('Soap & Toothpaste')">
+                <i class="fab fa-whatsapp"></i> Enquire on WhatsApp
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DAIRY -->
+      <div class="product-section" data-category="dairy">
+        <div class="product-section-header reveal">
+          <span class="sec-icon">🥛</span>
+          <h3>Dairy Products</h3>
+          <span class="sec-count">2 Products</span>
+        </div>
+        <div class="products-grid">
+          <div class="product-card reveal">
+            <div class="product-img">🥛<span class="product-badge badge-fresh">Fresh Daily</span></div>
+            <div class="product-body">
+              <div class="product-name">Full Cream Milk</div>
+              <div class="product-desc">Fresh pasteurised full-cream milk. Delivered fresh every morning. 500ml & 1L packs.</div>
+            </div>
+            <div class="product-footer">
+              <button class="product-enquire" onclick="enquireProduct('Full Cream Milk')">
+                <i class="fab fa-whatsapp"></i> Enquire on WhatsApp
+              </button>
+            </div>
+          </div>
+          <div class="product-card reveal">
+            <div class="product-img">🥚<span class="product-badge badge-fresh">Farm Fresh</span></div>
+            <div class="product-body">
+              <div class="product-name">Farm Fresh Eggs</div>
+              <div class="product-desc">Grade A large eggs. Farm-fresh and collected daily. Available in packs of 6, 12 & 30.</div>
+            </div>
+            <div class="product-footer">
+              <button class="product-enquire" onclick="enquireProduct('Farm Fresh Eggs')">
+                <i class="fab fa-whatsapp"></i> Enquire on WhatsApp
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- HOUSEHOLD -->
+      <div class="product-section" data-category="household">
+        <div class="product-section-header reveal">
+          <span class="sec-icon">🧹</span>
+          <h3>Household Items</h3>
+          <span class="sec-count">2 Products</span>
+        </div>
+        <div class="products-grid">
+          <div class="product-card reveal">
+            <div class="product-img">🧺<span class="product-badge badge-daily">Daily Use</span></div>
+            <div class="product-body">
+              <div class="product-name">Detergent & Cleaners</div>
+              <div class="product-desc">Surf Excel, Ariel, Rin — washing powder and liquid. Vim, Colin, Domex household cleaners.</div>
+            </div>
+            <div class="product-footer">
+              <button class="product-enquire" onclick="enquireProduct('Detergent & Cleaners')">
+                <i class="fab fa-whatsapp"></i> Enquire on WhatsApp
+              </button>
+            </div>
+          </div>
+          <div class="product-card reveal">
+            <div class="product-img">🧻<span class="product-badge badge-daily">Daily Use</span></div>
+            <div class="product-body">
+              <div class="product-name">Tissue & Paper Products</div>
+              <div class="product-desc">Tissue rolls, kitchen towels, paper plates, garbage bags and more household essentials.</div>
+            </div>
+            <div class="product-footer">
+              <button class="product-enquire" onclick="enquireProduct('Tissue & Paper Products')">
+                <i class="fab fa-whatsapp"></i> Enquire on WhatsApp
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CTA -->
+      <div class="reveal" style="background:var(--navy);border-radius:var(--r-xl);padding:44px;text-align:center;margin-top:20px">
+        <div style="font-size:2.4rem;margin-bottom:12px">💬</div>
+        <h3 style="font-family:'Syne',sans-serif;font-size:1.5rem;font-weight:800;color:#fff;margin-bottom:8px">Can't find what you need?</h3>
+        <p style="color:rgba(255,255,255,0.6);margin-bottom:24px">Message us on WhatsApp and we'll check our full stock for you.</p>
+        <button class="btn btn-wa btn-lg" onclick="quickEnquiry()">
+          <i class="fab fa-whatsapp"></i> WhatsApp Us Now
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="nav-brand"><div class="nav-brand-icon">🛒</div><div><div class="nav-brand-text">Smart Mart</div><div class="nav-brand-sub">Departmental Store</div></div></div>
+        <p>Everything You Need In One Place.</p>
+        <div class="footer-social">
+          <a href="#" class="f-social"><i class="fab fa-facebook"></i></a>
+          <a href="#" class="f-social"><i class="fab fa-instagram"></i></a>
+          <a href="https://wa.me/919999999999" target="_blank" class="f-social"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-col"><h4>Pages</h4><ul><li><a href="index.html">Home</a></li><li><a href="products.html">Products</a></li><li><a href="offers.html">Offers</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer-col"><h4>Categories</h4><ul><li><a href="#">Groceries</a></li><li><a href="#">Snacks</a></li><li><a href="#">Beverages</a></li><li><a href="#">Dairy</a></li><li><a href="#">Household</a></li></ul></div>
+      <div class="footer-col"><h4>Contact</h4><ul><li><a href="tel:9999999999"><i class="fas fa-phone" style="margin-right:6px;color:var(--green)"></i>+91 99999 99999</a></li><li><a href="https://wa.me/919999999999" target="_blank"><i class="fab fa-whatsapp" style="margin-right:6px;color:var(--green)"></i>WhatsApp</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2025 <span>Smart Mart Departmental Store</span>. All rights reserved.</p></div>
+  </footer>
+
+  <script src="js/script.js"></script>
+  <script>
+    /* Product category filter */
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', function () {
+        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+        this.classList.add('active');
+        const filter = this.dataset.filter;
+        document.querySelectorAll('.product-section').forEach(sec => {
+          sec.style.display = (filter === 'all' || sec.dataset.category === filter) ? '' : 'none';
+        });
+      });
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Mart Departmental Store — Everything You Need In One Place</title>
+  <meta name="description" content="Smart Mart Departmental Store — Fresh groceries, daily essentials, household products and more at affordable prices." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- ===================== FLOATING WHATSAPP ===================== -->
+  <a href="https://wa.me/919999999999?text=Hello%2C%20I%20visited%20Smart%20Mart%20website%20and%20would%20like%20to%20enquire."
+     class="wa-float" target="_blank" title="Chat on WhatsApp" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-brand">
+      <div class="nav-brand-icon">🛒</div>
+      <div>
+        <div class="nav-brand-text">Smart Mart</div>
+        <div class="nav-brand-sub">Departmental Store</div>
+      </div>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="offers.html">Offers</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="#" onclick="quickEnquiry()" class="nav-cta">
+        <i class="fab fa-whatsapp"></i> WhatsApp
+      </a></li>
+    </ul>
+    <div class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav -->
+  <div class="mobile-nav" id="mobileNav">
+    <a href="index.html"><i class="fas fa-home" style="margin-right:8px"></i>Home</a>
+    <a href="products.html"><i class="fas fa-box" style="margin-right:8px"></i>Products</a>
+    <a href="offers.html"><i class="fas fa-tag" style="margin-right:8px"></i>Offers</a>
+    <a href="about.html"><i class="fas fa-store" style="margin-right:8px"></i>About</a>
+    <a href="contact.html"><i class="fas fa-phone" style="margin-right:8px"></i>Contact</a>
+    <a href="#" onclick="quickEnquiry()" class="m-cta"><i class="fab fa-whatsapp" style="margin-right:8px"></i>WhatsApp Us</a>
+  </div>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="home">
+    <div class="hero-grid-bg"></div>
+    <div class="hero-content">
+      <!-- Text -->
+      <div>
+        <div class="hero-badge">
+          <i class="fas fa-store" style="font-size:11px"></i>
+          Your Local Superstore
+        </div>
+        <h1 class="hero-title">
+          Welcome to<br />
+          <span class="accent">Smart Mart</span>
+          <span class="line2">Departmental Store</span>
+        </h1>
+        <p class="hero-sub">
+          Fresh Groceries, Daily Essentials and Household Products —
+          all under one roof at prices your wallet will love.
+        </p>
+        <div class="hero-btns">
+          <a href="products.html" class="btn btn-primary btn-lg">
+            <i class="fas fa-box-open"></i> View Products
+          </a>
+          <a href="#" onclick="quickEnquiry()" class="btn btn-outline btn-lg">
+            <i class="fab fa-whatsapp"></i> Contact on WhatsApp
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <div class="num"><span data-count="500" data-suffix="+">500+</span></div>
+            <div class="lbl">Products</div>
+          </div>
+          <div class="hero-stat">
+            <div class="num"><span data-count="7" data-suffix="">7</span></div>
+            <div class="lbl">Categories</div>
+          </div>
+          <div class="hero-stat">
+            <div class="num"><span data-count="2000" data-suffix="+">2000+</span></div>
+            <div class="lbl">Happy Customers</div>
+          </div>
+        </div>
+      </div>
+      <!-- Visual -->
+      <div class="hero-visual">
+        <div class="hero-visual-ring">
+          <div class="orbit-dot">🥦</div>
+          <div class="orbit-dot">🥛</div>
+          <div class="orbit-dot">🍪</div>
+          <div class="orbit-dot">🧴</div>
+          <div class="hero-visual-inner">🛒</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== OFFER TICKER ===================== -->
+  <div class="offer-ticker">
+    <div class="ticker-wrap">
+      <div class="ticker-label">🔥 Hot Deals</div>
+      <div class="ticker-track">
+        <div class="ticker-inner">
+          <span>🛒 Weekly Grocery Offers — Up to 20% Off</span>
+          <span>🥛 Buy 1 Get 1 Free on Select Dairy Products</span>
+          <span>🧹 Festival Special — Household Essentials Discounted</span>
+          <span>🍪 Family Combo Packs — Best Value</span>
+          <span>🎉 Weekend Deals Every Saturday & Sunday</span>
+          <!-- Duplicate for seamless loop -->
+          <span>🛒 Weekly Grocery Offers — Up to 20% Off</span>
+          <span>🥛 Buy 1 Get 1 Free on Select Dairy Products</span>
+          <span>🧹 Festival Special — Household Essentials Discounted</span>
+          <span>🍪 Family Combo Packs — Best Value</span>
+          <span>🎉 Weekend Deals Every Saturday & Sunday</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== CATEGORIES ===================== -->
+  <section class="section" id="categories">
+    <div class="s-header reveal">
+      <div class="s-eyebrow"><i class="fas fa-th-large" style="font-size:10px"></i> Browse by Category</div>
+      <h2 class="s-title">Shop by <span>Department</span></h2>
+      <p class="s-sub">Everything you need, neatly organised for easy shopping.</p>
+      <div class="s-rule"></div>
+    </div>
+    <div class="categories-grid container">
+      <div class="cat-card reveal" data-link="products.html">
+        <div class="cat-icon">🌾</div>
+        <div class="cat-name">Groceries</div>
+        <div class="cat-count">80+ items</div>
+      </div>
+      <div class="cat-card reveal" data-link="products.html">
+        <div class="cat-icon">🍪</div>
+        <div class="cat-name">Snacks</div>
+        <div class="cat-count">60+ items</div>
+      </div>
+      <div class="cat-card reveal" data-link="products.html">
+        <div class="cat-icon">🥤</div>
+        <div class="cat-name">Beverages</div>
+        <div class="cat-count">45+ items</div>
+      </div>
+      <div class="cat-card reveal" data-link="products.html">
+        <div class="cat-icon">🧹</div>
+        <div class="cat-name">Household</div>
+        <div class="cat-count">70+ items</div>
+      </div>
+      <div class="cat-card reveal" data-link="products.html">
+        <div class="cat-icon">🧴</div>
+        <div class="cat-name">Personal Care</div>
+        <div class="cat-count">55+ items</div>
+      </div>
+      <div class="cat-card reveal" data-link="products.html">
+        <div class="cat-icon">🥛</div>
+        <div class="cat-name">Dairy</div>
+        <div class="cat-count">30+ items</div>
+      </div>
+      <div class="cat-card reveal" data-link="products.html">
+        <div class="cat-icon">📓</div>
+        <div class="cat-name">Stationery</div>
+        <div class="cat-count">40+ items</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FEATURED PRODUCTS ===================== -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="s-header reveal">
+        <div class="s-eyebrow"><i class="fas fa-star" style="font-size:10px"></i> Top Picks</div>
+        <h2 class="s-title">Popular <span>Products</span></h2>
+        <p class="s-sub">Our most-loved items — always fresh, always available.</p>
+        <div class="s-rule"></div>
+      </div>
+      <div class="products-grid">
+
+        <div class="product-card reveal">
+          <div class="product-img">
+            🌾
+            <span class="product-badge badge-fresh">Fresh</span>
+          </div>
+          <div class="product-body">
+            <div class="product-name">Premium Basmati Rice</div>
+            <div class="product-desc">Long-grain, aromatic basmati rice. Available in 1kg, 5kg & 25kg packs.</div>
+          </div>
+          <div class="product-footer">
+            <button class="product-enquire" onclick="enquireProduct('Premium Basmati Rice')">
+              <i class="fab fa-whatsapp"></i> Enquire on WhatsApp
+            </button>
+          </div>
+        </div>
+
+        <div class="product-card reveal">
+          <div class="product-img">
+            🫙
+            <span class="product-badge badge-popular">Popular</span>
+          </div>
+          <div class="product-body">
+            <div class="product-name">Refined Cooking Oil</div>
+            <div class="product-desc">Sunflower & groundnut cooking oil. Heart-healthy, cholesterol-free options.</div>
+          </div>
+          <div class="product-footer">
+            <button class="product-enquire" onclick="enquireProduct('Refined Cooking Oil')">
+              <i class="fab fa-whatsapp"></i> Enquire on WhatsApp
+            </button>
+          </div>
+        </div>
+
+        <div class="product-card reveal">
+          <div class="product-img">
+            🥛
+            <span class="product-badge badge-fresh">Fresh Daily</span>
+          </div>
+          <div class="product-body">
+            <div class="product-name">Full Cream Milk</div>
+            <div class="product-desc">Fresh pasteurised full-cream milk. Delivered daily, 500ml & 1L packs.</div>
+          </div>
+          <div class="product-footer">
+            <button class="product-enquire" onclick="enquireProduct('Full Cream Milk')">
+              <i class="fab fa-whatsapp"></i> Enquire on WhatsApp
+            </button>
+          </div>
+        </div>
+
+        <div class="product-card reveal">
+          <div class="product-img">
+            🍪
+            <span class="product-badge badge-popular">Popular</span>
+          </div>
+          <div class="product-body">
+            <div class="product-name">Assorted Biscuits</div>
+            <div class="product-desc">Marie, Bourbon, Cream crackers & more. All major brands available.</div>
+          </div>
+          <div class="product-footer">
+            <button class="product-enquire" onclick="enquireProduct('Assorted Biscuits')">
+              <i class="fab fa-whatsapp"></i> Enquire on WhatsApp
+            </button>
+          </div>
+        </div>
+
+      </div>
+      <div style="text-align:center;margin-top:40px" class="reveal">
+        <a href="products.html" class="btn btn-dark btn-lg">
+          View All Products <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TRUST STRIP ===================== -->
+  <section style="background:var(--navy);padding:40px 5%">
+    <div style="max-width:1200px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:28px;text-align:center">
+      <div class="reveal">
+        <div style="font-size:2rem;margin-bottom:8px">🚀</div>
+        <div style="font-family:'Syne',sans-serif;font-size:0.9rem;font-weight:700;color:#fff;margin-bottom:4px">Quick Service</div>
+        <div style="font-size:0.78rem;color:rgba(255,255,255,0.45)">Fast billing & checkout</div>
+      </div>
+      <div class="reveal">
+        <div style="font-size:2rem;margin-bottom:8px">✅</div>
+        <div style="font-family:'Syne',sans-serif;font-size:0.9rem;font-weight:700;color:#fff;margin-bottom:4px">Quality Assured</div>
+        <div style="font-size:0.78rem;color:rgba(255,255,255,0.45)">Only trusted brands</div>
+      </div>
+      <div class="reveal">
+        <div style="font-size:2rem;margin-bottom:8px">💰</div>
+        <div style="font-family:'Syne',sans-serif;font-size:0.9rem;font-weight:700;color:#fff;margin-bottom:4px">Best Prices</div>
+        <div style="font-size:0.78rem;color:rgba(255,255,255,0.45)">Competitive & fair pricing</div>
+      </div>
+      <div class="reveal">
+        <div style="font-size:2rem;margin-bottom:8px">🤝</div>
+        <div style="font-family:'Syne',sans-serif;font-size:0.9rem;font-weight:700;color:#fff;margin-bottom:4px">Community First</div>
+        <div style="font-size:0.78rem;color:rgba(255,255,255,0.45)">Serving locals since 2010</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CTA ===================== -->
+  <section class="section">
+    <div class="container reveal" style="text-align:center;max-width:640px">
+      <div class="s-eyebrow" style="margin-bottom:16px">📱 Get in Touch</div>
+      <h2 class="s-title">Need a Specific Product?<br /><span>Ask Us on WhatsApp</span></h2>
+      <p class="s-sub" style="margin-bottom:32px">Can't find what you're looking for? Message us and we'll check availability instantly.</p>
+      <a href="#" onclick="quickEnquiry()" class="btn btn-wa btn-lg">
+        <i class="fab fa-whatsapp"></i> Chat on WhatsApp
+      </a>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="nav-brand">
+          <div class="nav-brand-icon">🛒</div>
+          <div>
+            <div class="nav-brand-text">Smart Mart</div>
+            <div class="nav-brand-sub">Departmental Store</div>
+          </div>
+        </div>
+        <p>Everything You Need In One Place — fresh groceries, daily essentials and quality household products at affordable prices.</p>
+        <div class="footer-social">
+          <a href="#" class="f-social"><i class="fab fa-facebook"></i></a>
+          <a href="#" class="f-social"><i class="fab fa-instagram"></i></a>
+          <a href="https://wa.me/919999999999" target="_blank" class="f-social"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="offers.html">Offers</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <ul>
+          <li><a href="products.html">Groceries</a></li>
+          <li><a href="products.html">Snacks</a></li>
+          <li><a href="products.html">Beverages</a></li>
+          <li><a href="products.html">Dairy</a></li>
+          <li><a href="products.html">Household</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:9999999999"><i class="fas fa-phone" style="margin-right:6px;color:var(--green)"></i>+91 99999 99999</a></li>
+          <li><a href="https://wa.me/919999999999" target="_blank"><i class="fab fa-whatsapp" style="margin-right:6px;color:var(--green)"></i>WhatsApp</a></li>
+          <li style="color:rgba(255,255,255,0.4);font-size:0.82rem;margin-top:6px"><i class="fas fa-map-marker-alt" style="margin-right:6px;color:var(--green)"></i>Main Road, Your City, State — 000000</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 <span>Smart Mart Departmental Store</span>. All rights reserved. | Everything You Need In One Place</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us — Smart Mart Departmental Store</title>
+  <meta name="description" content="About Smart Mart — your trusted local departmental store providing quality daily essentials at affordable prices." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <a href="https://wa.me/919999999999?text=Hello%2C%20I%20visited%20Smart%20Mart%20website%20and%20would%20like%20to%20enquire."
+     class="wa-float" target="_blank" aria-label="WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-brand">
+      <div class="nav-brand-icon">🛒</div>
+      <div><div class="nav-brand-text">Smart Mart</div><div class="nav-brand-sub">Departmental Store</div></div>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="offers.html">Offers</a></li>
+      <li><a href="about.html" class="active">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="#" onclick="quickEnquiry()" class="nav-cta"><i class="fab fa-whatsapp"></i> WhatsApp</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+  </nav>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="index.html"><i class="fas fa-home" style="margin-right:8px"></i>Home</a>
+    <a href="products.html"><i class="fas fa-box" style="margin-right:8px"></i>Products</a>
+    <a href="offers.html"><i class="fas fa-tag" style="margin-right:8px"></i>Offers</a>
+    <a href="about.html"><i class="fas fa-store" style="margin-right:8px"></i>About</a>
+    <a href="contact.html"><i class="fas fa-phone" style="margin-right:8px"></i>Contact</a>
+    <a href="#" onclick="quickEnquiry()" class="m-cta"><i class="fab fa-whatsapp" style="margin-right:8px"></i>WhatsApp Us</a>
+  </div>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="page-hero-content">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <i class="fas fa-chevron-right" style="font-size:9px;opacity:0.5"></i>
+        <span style="color:rgba(255,255,255,0.7)">About Us</span>
+      </div>
+      <h1>About <span>Smart Mart</span></h1>
+      <p>Your trusted local store serving the community since 2010</p>
+    </div>
+  </section>
+
+  <!-- ABOUT INTRO -->
+  <section class="section">
+    <div class="about-grid container">
+      <!-- Visual card -->
+      <div class="about-visual reveal">
+        <div class="about-visual-card">
+          <div class="about-emoji">🏪</div>
+          <div class="about-visual-title">Smart Mart</div>
+          <div class="about-visual-sub">Departmental Store · Est. 2010</div>
+          <div class="about-stat-row">
+            <div class="about-stat-box">
+              <div class="num" data-count="500" data-suffix="+">500+</div>
+              <div class="lbl">Products</div>
+            </div>
+            <div class="about-stat-box">
+              <div class="num" data-count="7" data-suffix="">7</div>
+              <div class="lbl">Categories</div>
+            </div>
+            <div class="about-stat-box">
+              <div class="num" data-count="2000" data-suffix="+">2000+</div>
+              <div class="lbl">Customers</div>
+            </div>
+            <div class="about-stat-box">
+              <div class="num" data-count="15" data-suffix="">15</div>
+              <div class="lbl">Years Serving</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Text -->
+      <div class="about-text reveal">
+        <div class="s-eyebrow">🏪 Our Story</div>
+        <h2>Serving the Community <span>Since 2010</span></h2>
+        <p>
+          Smart Mart Departmental Store provides a wide range of daily essentials
+          including groceries, snacks, beverages, household products and personal
+          care items under one convenient roof.
+        </p>
+        <p>
+          We aim to provide quality products at affordable prices for our local
+          community. Every product on our shelves is carefully selected to ensure
+          freshness, quality and value — because you deserve nothing less.
+        </p>
+        <p>
+          From your morning milk to monthly grocery stocking, from snacks for the
+          kids to household cleaning supplies — Smart Mart is your one-stop
+          shopping destination for everything your family needs.
+        </p>
+
+        <div class="about-values">
+          <div class="about-value">
+            <div class="about-value-icon">✅</div>
+            <div>
+              <strong>Quality You Can Trust</strong>
+              <span>All products sourced from trusted brands and verified suppliers</span>
+            </div>
+          </div>
+          <div class="about-value">
+            <div class="about-value-icon">💰</div>
+            <div>
+              <strong>Prices That Make Sense</strong>
+              <span>Competitive pricing to give you maximum value for your money</span>
+            </div>
+          </div>
+          <div class="about-value">
+            <div class="about-value-icon">🤝</div>
+            <div>
+              <strong>Community First</strong>
+              <span>Supporting our local community for over 15 years with honest service</span>
+            </div>
+          </div>
+          <div class="about-value">
+            <div class="about-value-icon">🚀</div>
+            <div>
+              <strong>Always Well Stocked</strong>
+              <span>Regular deliveries ensure shelves are always full and fresh</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="s-header reveal">
+        <div class="s-eyebrow">⭐ Why Choose Us</div>
+        <h2 class="s-title">What Makes <span>Smart Mart</span> Different</h2>
+        <p class="s-sub">We're not just a store — we're part of your neighbourhood.</p>
+        <div class="s-rule"></div>
+      </div>
+      <div class="why-grid">
+        <div class="why-card reveal">
+          <div class="why-icon">🌾</div>
+          <div class="why-title">Always Fresh</div>
+          <div class="why-desc">Daily replenishment of perishables. Fresh milk, eggs, and bread delivered every morning.</div>
+        </div>
+        <div class="why-card reveal">
+          <div class="why-icon">🏷️</div>
+          <div class="why-title">Affordable Prices</div>
+          <div class="why-desc">We keep our margins fair so you get the best value on every single product you buy.</div>
+        </div>
+        <div class="why-card reveal">
+          <div class="why-icon">🧹</div>
+          <div class="why-title">Clean & Organised</div>
+          <div class="why-desc">A clean, well-organised store makes your shopping experience quick and pleasant.</div>
+        </div>
+        <div class="why-card reveal">
+          <div class="why-icon">😊</div>
+          <div class="why-title">Friendly Staff</div>
+          <div class="why-desc">Our helpful team is always ready to assist you in finding what you need.</div>
+        </div>
+        <div class="why-card reveal">
+          <div class="why-icon">📱</div>
+          <div class="why-title">WhatsApp Orders</div>
+          <div class="why-desc">Message us your requirements and we'll confirm availability immediately.</div>
+        </div>
+        <div class="why-card reveal">
+          <div class="why-icon">📦</div>
+          <div class="why-title">Bulk Available</div>
+          <div class="why-desc">Special pricing and arrangements available for bulk and wholesale purchases.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MISSION SECTION -->
+  <section style="background:var(--grad-hero);padding:80px 5%;position:relative;overflow:hidden">
+    <div style="position:absolute;inset:0;background:radial-gradient(ellipse at 70% 50%,rgba(0,200,83,0.1),transparent 60%)"></div>
+    <div style="max-width:800px;margin:0 auto;text-align:center;position:relative" class="reveal">
+      <div class="s-eyebrow" style="background:rgba(0,200,83,0.12);color:var(--green);border-color:rgba(0,200,83,0.28)">🎯 Our Mission</div>
+      <h2 style="font-family:'Syne',sans-serif;font-size:clamp(1.8rem,4vw,3rem);font-weight:800;color:#fff;letter-spacing:-0.5px;margin:16px 0 20px;line-height:1.15">
+        "Everything You Need —<br><span style="color:var(--green)">In One Place"</span>
+      </h2>
+      <p style="color:rgba(255,255,255,0.65);font-size:1.05rem;line-height:1.8;margin-bottom:32px">
+        Our mission is simple: to be the most reliable and convenient departmental store for every family in our community. We stock everything you could need, price it fairly, and serve you with a smile.
+      </p>
+      <a href="contact.html" class="btn btn-primary btn-lg">
+        <i class="fas fa-phone"></i> Visit or Contact Us
+      </a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="nav-brand"><div class="nav-brand-icon">🛒</div><div><div class="nav-brand-text">Smart Mart</div><div class="nav-brand-sub">Departmental Store</div></div></div>
+        <p>Everything You Need In One Place.</p>
+        <div class="footer-social">
+          <a href="#" class="f-social"><i class="fab fa-facebook"></i></a>
+          <a href="#" class="f-social"><i class="fab fa-instagram"></i></a>
+          <a href="https://wa.me/919999999999" target="_blank" class="f-social"><i class="fab fa-whatsapp"></i></a>
+        </div>
+      </div>
+      <div class="footer-col"><h4>Pages</h4><ul><li><a href="index.html">Home</a></li><li><a href="products.html">Products</a></li><li><a href="offers.html">Offers</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div class="footer-col"><h4>Categories</h4><ul><li><a href="products.html">Groceries</a></li><li><a href="products.html">Snacks</a></li><li><a href="products.html">Beverages</a></li><li><a href="products.html">Dairy</a></li><li><a href="products.html">Household</a></li></ul></div>
+      <div class="footer-col"><h4>Contact</h4><ul><li><a href="tel:9999999999"><i class="fas fa-phone" style="margin-right:6px;color:var(--green)"></i>+91 99999 99999</a></li><li><a href="https://wa.me/919999999999" target="_blank"><i class="fab fa-whatsapp" style="margin-right:6px;color:var(--green)"></i>WhatsApp</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2025 <span>Smart Mart Departmental Store</span>. All rights reserved.</p></div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
